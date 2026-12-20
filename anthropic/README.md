@@ -1,2 +1,3 @@
 ## Anthropic skilljars
-1. [Claude 101](https://anthropic.skilljar.com/claude-101)
+1. [Claude 101](https://academy.claude.com/courses/claude-101)
+2. [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action)
